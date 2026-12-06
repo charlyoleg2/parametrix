@@ -62,9 +62,9 @@
 		"clean": "rimraf build dist node_modules output"
 	},
 	"dependencies": {
-		"designix": "^1.0.42",
-		"geomcli": "^1.0.42",
-		"geometrix": "^1.0.42"
+		"designix": "^1.0.43",
+		"geomcli": "^1.0.43",
+		"geometrix": "^1.0.43"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
@@ -73,9 +73,9 @@
 		"eslint": "^10.16.0",
 		"eslint-config-prettier": "^10.1.9",
 		"npm-run-all2": "^9.1.0",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"rimraf": "^6.1.4",
-		"tsdown": "^0.23.7",
+		"tsdown": "^0.23.8",
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.74.0",
 		"vitest": "^5.1.2"
