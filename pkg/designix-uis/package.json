@@ -80,7 +80,7 @@
 		"clean": "rimraf node_modules build dist tmp"
 	},
 	"dependencies": {
-		"feli": "^1.0.22"
+		"feli": "^1.0.23"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
