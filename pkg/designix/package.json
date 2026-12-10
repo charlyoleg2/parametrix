@@ -86,9 +86,9 @@
 		"npm-run-all2": "^9.1.0",
 		"prettier": "^3.10.2",
 		"rimraf": "^6.1.4",
-		"rolldown": "^1.4.0",
+		"rolldown": "^1.5.0",
 		"svgo": "^4.1.0",
-		"tsdown": "^0.23.9",
+		"tsdown": "^0.23.10",
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.75.0",
 		"vitest": "^5.1.2"
