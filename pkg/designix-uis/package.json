@@ -80,7 +80,7 @@
 		"clean": "rimraf node_modules build dist tmp"
 	},
 	"dependencies": {
-		"feli": "^1.0.23"
+		"feli": "^1.0.24"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
@@ -91,7 +91,7 @@
 		"jsr": "^0.16.1",
 		"npm-run-all2": "^9.1.0",
 		"prettier": "^3.10.2",
-		"rimraf": "^6.1.4",
+		"rimraf": "^6.1.5",
 		"shx": "^0.4.0",
 		"tsdown": "^0.23.10",
 		"typescript": "^6.0.3",
