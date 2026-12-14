@@ -46,9 +46,9 @@
 		"clean": "rimraf build dist node_modules output"
 	},
 	"dependencies": {
-		"designix": "^1.0.43",
-		"geomcli": "^1.0.43",
-		"geometrix": "^1.0.43"
+		"designix": "^1.0.44",
+		"geomcli": "^1.0.44",
+		"geometrix": "^1.0.44"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
