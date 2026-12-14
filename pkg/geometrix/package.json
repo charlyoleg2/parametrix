@@ -66,7 +66,7 @@
 		"clean": "rimraf dist node_modules"
 	},
 	"dependencies": {
-		"@zip.js/zip.js": "^2.25.1",
+		"@zip.js/zip.js": "^2.27.0",
 		"json5": "^2.2.3"
 	},
 	"devDependencies": {
@@ -76,7 +76,7 @@
 		"eslint-config-prettier": "^10.2.0",
 		"jsr": "^0.16.1",
 		"npm-run-all2": "^9.1.0",
-		"prettier": "^3.10.2",
+		"prettier": "^3.10.3",
 		"rimraf": "^6.1.5",
 		"tsdown": "^0.23.10",
 		"typescript": "^6.0.3",
