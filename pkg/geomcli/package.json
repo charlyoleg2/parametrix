@@ -1,6 +1,6 @@
 {
 	"name": "geomcli",
-	"version": "1.0.43",
+	"version": "1.0.44",
 	"description": "the nodejs companion library of geometrix",
 	"private": false,
 	"repository": {
