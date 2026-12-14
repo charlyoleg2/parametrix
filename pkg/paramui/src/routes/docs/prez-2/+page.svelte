@@ -326,6 +326,7 @@ Ready for creating your <i>own</i> design-library?
 		</pre>
 		<pre>
 npm create parametrix@latest tom07
+npx bopac@latest
 		</pre>
 	</OneSlide>
 </Carousel>

@@ -332,6 +332,7 @@ Prêt pour créer votre <i>propre</i> librairie de designs?
 		</pre>
 		<pre>
 npm create parametrix@latest tom07
+npx bopac@latest
 		</pre>
 	</OneSlide>
 </Carousel>

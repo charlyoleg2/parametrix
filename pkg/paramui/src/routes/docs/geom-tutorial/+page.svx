@@ -259,6 +259,8 @@ For starting a new *geometrix design library*, use the scaffolding tool *create-
 npm create parametrix@latest
 # Or
 npm create parametrix@latest Sam08
+# Or
+npx bopac@latest
 ```
 
 Alternatively, you can use [parame51](https://github.com/charlyoleg2/parame51) as template. Or if you want to create several *geometrix design libraries* in your repo, use [parame53](https://github.com/charlyoleg2/parame53) as template.

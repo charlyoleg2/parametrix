@@ -18,6 +18,8 @@ The helper script *create-parametrix* generates the boilerplate for bootstraping
 npm create parametrix@latest
 # or
 # npm create parametrix@latest Sam08
+# or
+# npx bopac@latest
 cd parameBlabla
 npm install
 git init && git add -A && git commit -m "Initial commit" # optional
