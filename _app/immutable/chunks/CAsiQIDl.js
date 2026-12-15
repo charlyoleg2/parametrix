@@ -1,0 +1,1 @@
+import{nt as e}from"./CfPAnQl2.js";e();
