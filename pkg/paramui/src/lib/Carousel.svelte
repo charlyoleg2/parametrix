@@ -138,7 +138,7 @@
 	}
 </script>
 
-<aside class="backdrop" class={{ prezOn: prezActive }}>
+<aside class={{ backdrop: true, prezOn: prezActive }}>
 	<div bind:this={slideContent}></div>
 	<button onclick={goPrev}>&#60;&#60;&#60;</button><button class="mid" onclick={stopPrez}>
 		[ {slideIdx + 1} / {slideNb} ] Stop

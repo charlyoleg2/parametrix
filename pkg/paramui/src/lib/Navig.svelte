@@ -20,11 +20,14 @@
 	{#each menuList.pages as menuItem (menuItem.path)}
 		<div class="oneMenu">
 			{#if menuItem.path !== apidocPath}
-				<a href={resolve(menuItem.path)} class={{ page-active: menuSelected === menuItem.path }}>
+				<a
+					href={resolve(menuItem.path)}
+					class={{ pageActive: menuSelected === menuItem.path }}
+				>
 					{menuItem.label}
 				</a>
 			{/if}
-			<div class="arrow" class={{ arrow-active: menuSelected === menuItem.path }}></div>
+			<div class={{ arrow: true, arrowActive: menuSelected === menuItem.path }}></div>
 		</div>
 	{/each}
 	{#if menuList.category}
@@ -61,7 +64,7 @@
 		margin-top: 0.1rem;
 		margin-left: 0.1rem;
 	}
-	nav > div > a.page-active {
+	nav > div > a.pageActive {
 		color: colors.$menu-active;
 	}
 	nav > div > a:hover {
@@ -84,7 +87,7 @@
 		bottom: 0.2rem;
 		//left: 1rem;
 	}
-	nav > div > div.arrow-active {
+	nav > div > div.arrowActive {
 		display: block;
 	}
 	nav > span {

@@ -86,7 +86,7 @@
 	<input type="file" id="loadDLib" accept="text/javascript" onchange={loadDesignFile} />
 	<textarea rows="3" cols="80" readonly wrap="soft" value={loadMsg}></textarea>
 </article>
-<article class={{ step2: step2}}>
+<article class={{ step2: step2 }}>
 	<h3>Select a design-page</h3>
 	<ol>
 		{#each objK as iDesign (iDesign)}
