@@ -213,8 +213,7 @@
 		readonly
 		wrap="soft"
 		value={logValue}
-		class={{ colorErr: calcErr }}
-		class={{ colorWarn: calcWarn }}></textarea>
+		class={{ colorErr: calcErr, colorWarn: calcWarn }}></textarea>
 </section>
 <section>
 	<h2>

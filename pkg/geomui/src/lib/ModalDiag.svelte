@@ -34,7 +34,7 @@
 
 {#if modalOpen}
 	<aside class="backdrop">
-		<div class="dialog" class={{ sizeLarge: sizeLarge }}>
+		<div class={{ dialog: true, sizeLarge: sizeLarge }}>
 			<article class="question">
 				{@render children()}
 			</article>
