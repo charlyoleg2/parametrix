@@ -75,7 +75,7 @@
 </script>
 
 <h1>Dynamic import of geometrix-design</h1>
-<article class:step1>
+<article class={{ step1: step1 }}>
 	<h3>Load a javascript-geometrix-design-library-file</h3>
 	<p>
 		To generate the javascript embedding its dependencies, use:<br /><code>
@@ -86,7 +86,7 @@
 	<input type="file" id="loadDLib" accept="text/javascript" onchange={loadDesignFile} />
 	<textarea rows="3" cols="80" readonly wrap="soft" value={loadMsg}></textarea>
 </article>
-<article class:step2>
+<article class={{ step2: step2}}>
 	<h3>Select a design-page</h3>
 	<ol>
 		{#each objK as iDesign (iDesign)}
@@ -99,7 +99,7 @@
 		{/each}
 	</ol>
 </article>
-<article class:step3>
+<article class={{ step3: step3 }}>
 	<button class="higher" onclick={resetDesign}>Reset dynamic design</button>
 </article>
 {#if dPageDef}

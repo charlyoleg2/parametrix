@@ -95,7 +95,7 @@
 						</thead>
 						<tbody>
 							{#each Object.keys(subD[subInst].dparam) as param, pIdx (param)}
-								<tr class:changed={subD[subInst].dparam[param].chg}>
+								<tr class={{ changed: subD[subInst].dparam[param].chg }}>
 									<td>{pIdx + 1}</td>
 									<td>{param}</td>
 									<td>{subD[subInst].dparam[param].val}</td>

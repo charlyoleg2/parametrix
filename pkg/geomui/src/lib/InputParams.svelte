@@ -346,7 +346,7 @@
 			readonly
 			wrap="soft"
 			value={loadMsg}
-			class:colorWarn={applyWarn}></textarea>
+			class={{ colorWarn: applyWarn }}></textarea>
 		<table>
 			<thead>
 				<tr>
@@ -359,11 +359,11 @@
 							<button onclick={sizeBig}>+</button>
 						</span>
 					</td>
-					<td class:hideColumn>Unit</td>
-					<td class:hideColumn>Default</td>
+					<td class={{ hideColumn: hideColumn }}>Unit</td>
+					<td class={{ hideColumn: hideColumn }}>Default</td>
 					<td>Min</td>
 					<td>Max</td>
-					<td class:hideColumn>Step</td>
+					<td class={{ hideColumn: hideColumn }}>Step</td>
 				</tr>
 			</thead>
 			{#each htable as sect, sidx (sect.sectionName)}
@@ -379,9 +379,9 @@
 						</td>
 					</tr>
 				</tbody>
-				<tbody class:collaps={htableVis[sect.sectionID]}>
+				<tbody class={{ collaps: htableVis[sect.sectionID] }}>
 					{#each sect.params as param, pidx (param.name)}
-						<tr class:changed={sParams[pDef.partName][param.name] !== param.init}>
+						<tr class={{ changed: sParams[pDef.partName][param.name] !== param.init }}>
 							<td>{sidx + 1}.{pidx + 1}</td>
 							<td>
 								<button onclick={() => paramPict(param.name)}>{param.name}</button>
@@ -419,11 +419,11 @@
 									unknown
 								{/if}
 							</td>
-							<td class:hideColumn>{param.unit}</td>
-							<td class:hideColumn>{param.init}</td>
+							<td class={{ hideColumn: hideColumn }}>{param.unit}</td>
+							<td class={{ hideColumn: hideColumn }}>{param.init}</td>
 							<td>{param.min}</td>
 							<td>{param.max}</td>
-							<td class:hideColumn>{param.step}</td>
+							<td class={{ hideColumn: hideColumn }}>{param.step}</td>
 						</tr>
 					{/each}
 				</tbody>

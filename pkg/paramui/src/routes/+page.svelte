@@ -15,7 +15,7 @@
 			{#each menuCategory.pages as menuItem, itemIdx (menuItem.path)}
 				<li>
 					<img
-						class:alter={(listIdx + itemIdx) % 2 === 1}
+						class={{ alter: (listIdx + itemIdx) % 2 === 1 }}
 						src={asset(`puisvg/${menuItem.svg}` as Parameters<typeof asset>[0])}
 						alt={menuItem.label}
 					/>
